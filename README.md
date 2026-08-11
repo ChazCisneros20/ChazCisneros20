@@ -23,23 +23,27 @@ text to generate contextual, step-by-step directions from natural language user 
 library room-booking functionality.
 - Built the application as a single HTML file using with an interactive 3D campus map and integrated campus
 services.
+
 **PackageUpdateSearch - Senior Capstone Research Project**
 - Developed a Python package and CLI that analyzes a user’s software stack and suggests solutions based on reported
 issues with installed software.
 - Built CLI argument parsing and Reddit post retrieval through ReleaseTrainAPI, with an AI agent mode for
 extracting intended functions and parameters from user prompts.
 - Hosted the package on TestPyPI, enabling installation through pip. 
+
 **Grosherry - AI Agent Recipe Generator**
 - Developed a Streamlit web application that generates personalized recipes from items extracted from a user’s
 grocery receipt.
 - Implemented Tesseract OCR to extract grocery items and Ollama-Python running Gemma3:latest to generate
 recipes.
 - Integrated MongoDB to store grocery items, recipes, and user information for personalized generative output.
+
 **Who’s a Good Boy? - Godot XR Game Jam II, 1st Place**
 - Developed a therapy-oriented VR project using Godot Engine and GDScript, featuring immersive petting mechanics
 with a virtual pet.
 - Collaborated with a multidisciplinary development team and contributed to the development of the VR experience.
 - The project was additionally featured by Godot’s Games to Inspire You as a first-place project.
+
 **Flower Watering System - Database Management Project**
 - Developed a full-stack application using PostgreSQL, a Python backend, and an HTML frontend for database
 querying and data retrieval.
